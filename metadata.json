@@ -1,0 +1,6 @@
+{
+  "name": "Rasta Nav",
+  "description": "Route navigation and driving simulator with real Google Maps traffic or live mixed street traffic (cars, trucks, bikes, chingchi, donkey carts, cargo bikes, mini buses, buses, and pedestrians).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

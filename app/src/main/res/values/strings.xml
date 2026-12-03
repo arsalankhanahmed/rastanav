@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Rasta Nav</string>
+    <string name="from_hint">From (Origin)</string>
+    <string name="to_hint">To (Destination)</string>
+    <string name="start_driving">Start Driving</string>
+    <string name="stop_driving">End Drive</string>
+</resources>
